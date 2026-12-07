@@ -5,7 +5,7 @@ Tags: Guternberg, Block Pattern
 Requires at least: 6.7
 Tested up to: 7.1
 Requires PHP: 7.4
-Stable tag: 1.39.1
+Stable tag: 1.39.2
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -16,6 +16,7 @@ When you activate this plugin that create new custom post type for custom block 
 
 == Changelog ==
 
+= 1.39.2 =
 [ Security Fix ] Updated the bundled vk-admin library from 0.8.1 to 0.8.3, which adds safety measures for externally fetched content shown in the admin screen.
 
 = 1.39.1 =
