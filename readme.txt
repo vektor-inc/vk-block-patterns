@@ -16,6 +16,8 @@ When you activate this plugin that create new custom post type for custom block 
 
 == Changelog ==
 
+[ Security Fix ] Updated the bundled vk-admin library from 0.8.1 to 0.8.3, which adds safety measures for externally fetched content shown in the admin screen.
+
 = 1.39.1 =
 [ Bug Fix ] Fixed an issue where the initial pattern setting (auto add / show in candidate) was cleared every time the pattern was saved.
 [ Bug Fix ] Fixed an issue where the target post type in the initial pattern setting could fail to save when changed together with the add method, preventing patterns from being auto-inserted into new posts.
