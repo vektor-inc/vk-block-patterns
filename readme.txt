@@ -3,9 +3,9 @@ Contributors: vektor-inc,kurudrive,rickaddison7634,kaorock72,una9,shimotomoki,do
 Donate link:
 Tags: Guternberg, Block Pattern
 Requires at least: 6.7
-Tested up to: 7.1
+Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 1.39.2
+Stable tag: 1.39.3
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -15,6 +15,9 @@ You can make and register your original custom block patterns.
 When you activate this plugin that create new custom post type for custom block patterns. If you register custom patterns that you can select registered block patterns on edit screen.
 
 == Changelog ==
+
+= 1.39.3 =
+[ Other ] Updated "Tested up to" to WordPress 7.2.
 
 = 1.39.2 =
 [ Security Fix ] Updated the bundled vk-admin library from 0.8.1 to 0.8.3, which adds safety measures for externally fetched content shown in the admin screen.
