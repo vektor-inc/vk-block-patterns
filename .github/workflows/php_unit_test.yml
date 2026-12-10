@@ -12,6 +12,8 @@ jobs:
         if: contains(github.event.pull_request.labels.*.name, 'run-ci')
         runs-on: ubuntu-latest
         strategy:
+            # 1つの組み合わせが失敗しても、ほかの PHP / WP の組み合わせを最後まで実行して結果を見えるようにする
+            fail-fast: false
             matrix:
                 php-versions: ['7.4', '8.2', '8.3']
                 wp-versions: ['7.0', '6.9', '6.8']
